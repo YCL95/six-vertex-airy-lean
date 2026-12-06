@@ -168,3 +168,5 @@ import SixVertexJams.ClosedBridgeHermitianLaw
 import SixVertexJams.IceArcticEllipse
 import SixVertexJams.ArcticLDPUniform
 import SixVertexJams.ArcticCornerLargeDeviation
+import SixVertexJams.Manuscript
+import SixVertexJams.ComplexIzergin
