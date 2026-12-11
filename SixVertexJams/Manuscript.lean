@@ -4,8 +4,9 @@ import SixVertexJams.CornerTails
 import SixVertexJams.WeightNormalization
 
 /-!
-# Results for the December 6 six-vertex manuscript
+# Results for arXiv:2612.09921v1 (`six_vertex_airy_submission__1_.tex`)
 
+Matches `arXiv:2612.09921v1` (SHA-256 `524849001c69e588c20d2b1bf8f735ec344f382bf372ef88b92eb38b2b0929c5`).
 Square size is `n + 1`. The curve with Lean index zero is the manuscript's
 curve with index one. Equation (1.12) uses the original configuration law,
 clamps the uncentered positional path at both ends, and pads absent ranks
@@ -42,8 +43,8 @@ namespace ArcticCorner
 
 open Probe WindowLowerTail
 
-/-- Equations (1.13) and (1.14) together for one-based integer thresholds
-and rows at any corner. A value `i : Fin (n+1)` encodes the index `i.val+1`. -/
+/-- Theorem 1.5 (pointwise limit) and equations (1.13) and (1.14) for one-based
+integer thresholds and rows at any corner. A value `i : Fin (n+1)` encodes the index `i.val+1`. -/
 theorem tendsto_integerRow_logTail_tangentIntegral (corner : ArcticCorner) (P : Parameters)
     {z : ℝ × ℝ} (hz : z ∈ largeDeviationDomain (corner.parameters P))
     (s r : (n : ℕ) → Fin (n + 1))

@@ -1,6 +1,6 @@
 # Arctic edge fluctuations of the domain-wall six-vertex model
 
-Lean 4.24.0 companion to Yuchen Liao and Jianan Zhang's `six_vertex_arctic_1206_clean.tex`, SHA-256 `6b2984a97fc465ca979d267b976199f9daefe0112581d3fe83fdba1d8f73ad6e`. The Lake manifest pins Mathlib at commit `f897ebcf72cd16f89ab4577d0c826cd14afaafc7`. The table uses the numbering of this TeX file. Earlier numbers in historical proof comments refer to earlier manuscript drafts.
+Lean 4.24.0 companion to Yuchen Liao and Jianan Zhang's [arXiv:2612.09921v1](https://arxiv.org/abs/2612.09921) (`six_vertex_airy_submission__1_.tex`, SHA-256 `524849001c69e588c20d2b1bf8f735ec344f382bf372ef88b92eb38b2b0929c5`). The Lake manifest pins Mathlib at commit `f897ebcf72cd16f89ab4577d0c826cd14afaafc7`. The table uses the numbering of this arXiv v1 TeX file. Earlier numbers in historical proof comments refer to earlier manuscript drafts.
 
 ## Manuscript statements
 
@@ -15,6 +15,7 @@ All identifiers in the table are relative to the namespace `SixVertexJams`.
 | Theorem 1.4, first display | `ArcticCorner.exists_twoSided_row_tail` | Two-sided bound for every size, eligible row and nonnegative deviation. |
 | Theorem 1.4, second display | `ArcticCorner.exists_sharp_upper_row_tail` | Sharp upper bound with coefficient 4/3, finite-size prefactor, error term of order M^(5/2)/N^(2/3) and moderate-deviation range. Each of the two displayed estimates has its own positive constants, which can be enlarged to common constants. |
 | Theorem 1.5, (1.13)–(1.14) | `ArcticCorner.tendsto_integerRow_logTail_tangentIntegral`, `ArcticCorner.eventually_fixedRowLogTail_arcticRate_uniform`, `Probe.arcticRate_eq_tangentArea` | The actual reflected integer upper-tail event has log probability divided by the side length N tending to minus the integral between the two tangent tilts. The error is eventually uniform on each compact subset of the open frozen corner. |
+| Proposition 2.8, (2.21) | `Deletion.twoShiftPartition_eq_meanRejection` | Exact Laplace transform identity equating the two-shift partition function ratio with the probe rejection transform `𝔼[e^{-k D_{N,λ}}]`. |
 | Corollary 6.6 | `ArcticCorner.exists_integerShape_tail`, `ArcticCorner.interpolatedShape_tendsto_zero` | The finite lattice bound with its factor of square size and convergence in probability of the interpolated outer path on compact subsets. |
 | Theorem 7.6, Proposition 7.7 | `LineEnsemble.aggarwalHuang_characterization`, `WindowLowerTail.arcticEnsembleLimit_ordered_Gibbs_compact_tilts`, `LineEnsemble.exists_parabolicAiryShift_of_gibbs` | Diffusivity-one characterization, diffusivity-two Gibbs subsequential limits and classification up to an independent additive shift. |
 | (8.1)–(8.2) | `LineEnsemble.lintegral_stationaryAiryProbe_eq_one` | The stationary parabolically shifted Airy law gives mean one for the manuscript probe for every positive tilt. |

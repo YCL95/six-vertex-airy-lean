@@ -1,4 +1,4 @@
-"""Exact rational checks of the deletion identity, original TeX lines 777–815.
+"""Exact rational checks of the deletion identity (arXiv:2612.09921v1, Proposition 2.8, eq. (2.21), TeX lines 882–940).
 
 Run with Python 3.10+ and no third-party packages. Vertex states are four-tuples
 in the paper's (west, south, east, north) order.
