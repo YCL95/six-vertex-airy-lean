@@ -46,3 +46,9 @@ The `verification` directory contains the original and revised audit logs, indep
 
 For the individual target lists, run `lake env lean AxiomAudit.lean` and `lake env lean Audit.lean`. These commands report dependencies for the designated constants. The correspondence table and definitions identify which mathematical statements these constants express. The hypotheses in the paper (admissible weights, interior observation points and compactness where specified) are explicit in the Lean statements.
 
+
+## License
+
+Copyright 2026 Yuchen Liao
+
+This project is licensed under the Apache License, Version 2.0. See [LICENSE](LICENSE) for the full text.
